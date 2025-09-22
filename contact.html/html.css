@@ -1,0 +1,50 @@
+body {
+    background-position-x: center;
+    background-image: url(./images/gratisography-flower-beard-1\ \(1\).jpg);
+    -moz-box-flexgroup: initial;
+}
+
+h1{
+    text-align: center;
+    font-size: xxx-large;
+    background: fixed;
+    color: antiquewhite;
+}
+    
+
+
+.paragraph{
+    text-align: justify;
+    text-align: center;
+    text-overflow: unset;
+    color: rgb(249, 247, 250);
+    font-size: xx-large;
+    font-weight: 600;
+    padding: 7rem;
+    gap: 10rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.border-line {
+    color: burlywood;
+}
+
+.Images{
+    text-align: start;
+    margin-bottom: auto;
+    transition: all;
+    width: 10rem;
+    height: 10rem;
+
+}
+
+.footer {
+    color: ghostwhite;
+    text-align: start;
+    font-size: x-large;
+    width: .6;
+    gap: 10rem;
+    font-language-override: inherit;
+}
